@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIMe | 에이미</title>
+<meta name="description" content="매장 안내부터 주문과 식당 예약까지. 말로 부탁하는 AI 도우미 에이미를 만나보세요.">
+<link rel="icon" href="logo.webp">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fffefa;color:#193729;font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;letter-spacing:-.04em}header,section{width:min(88%,1140px);margin:auto}header{padding-top:20px}header img{width:128px;mix-blend-mode:multiply;margin-left:-9px}h1,h2,h3,p,figure{margin:0}h1,h2{letter-spacing:-.075em;line-height:1.25}h1{font-size:clamp(36px,4.9vw,67px);margin:22px 0}h2{font-size:clamp(31px,3.3vw,46px);margin:15px 0 24px}em{color:#509611;font-style:normal}p{font-size:clamp(16px,1.4vw,19px);line-height:1.82;color:#485b50}.eyebrow{color:#477c20;font-size:15px;font-weight:750;letter-spacing:.04em}.hero{display:grid;grid-template-columns:54% 43%;justify-content:space-between;align-items:center;padding:24px 0 78px}
+figure{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:1/1.11;border-radius:46% 46% 36px 36px;box-shadow:0 14px 36px #26391410;background:#fff}video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}#hello{opacity:0;transition:opacity .16s}.awake #hello{opacity:1}button{display:inline-flex;align-items:center;justify-content:center;gap:12px;cursor:pointer;font:inherit;font-size:18px;font-weight:bold;color:white;background:#1c482e;border:none;border-radius:50px;padding:17px 30px;margin-top:32px;min-width:195px}button:hover{background:#306722}button:focus-visible{outline:3px solid #7fc63d;outline-offset:4px}button svg{width:22px;fill:#c8fc8a}
+.story{background:#f0f6e9}section:not(.hero){padding:86px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px}article{background:#fff;border-radius:26px;padding:30px;text-align:center}article div{height:clamp(235px,22vw,315px);display:flex;align-items:center;justify-content:center;margin-bottom:24px}article img{height:100%;width:100%;object-fit:contain}.pair img{width:51%;height:94%}.pair img+img{width:47%;height:100%}article h3{font-size:clamp(20px,1.75vw,25px);line-height:1.42;letter-spacing:-.055em;margin:10px 0}article p{font-size:16px}
+.systems,.japan{display:grid;grid-template-columns:43% 51%;align-items:center;justify-content:space-between}.dark{background:#143826;color:white}.dark p{color:#e1ecde}.dark .eyebrow{color:#b6eb81}.industries b{color:white;font-size:19px}footer{text-align:center;padding:26px;font-size:14px;letter-spacing:.04em;color:#4d6255}
+@media(max-width:800px){header{text-align:center;padding-top:8px}header img{width:102px;margin:0}.hero,.grid,.systems,.japan{grid-template-columns:100%;gap:26px}.hero{text-align:center;padding:18px 0 46px}.hero h1{font-size:clamp(30px,8.65vw,54px);margin:13px 0}.hero p{line-height:1.65}.eyebrow{font-size:14px}button{margin-top:20px;font-size:16px;padding:14px 25px}figure{width:min(100%,400px);margin:auto}section:not(.hero){padding:54px 0}article{padding:23px 12px}article div{height:clamp(175px,55vw,300px);margin-bottom:15px}.grid{margin-top:20px;gap:16px}.industries b{font-size:17px}figcaption{bottom:3%}}
+
+.systems{width:min(92%,1320px);grid-template-columns:31% 65%}.systems p+p{margin-top:14px}.scene{background:#ffd526;position:relative;border-radius:25px;overflow:hidden}.scene>svg{display:block;width:100%;letter-spacing:-1px}
+@media(max-width:960px){.systems{grid-template-columns:100%;width:88%;gap:28px}.systems br{display:none}.systems br:after{content:' '}.systems h2{max-width:14em}.scene{border-radius:16px}}
+
+figure{aspect-ratio:auto;border-radius:46% 46% 30px 30px / 38% 38% 30px 30px;background:#f7f7f9}
+.movie{position:relative;aspect-ratio:1/1.01;overflow:hidden}
+.zzz{position:absolute;right:11%;top:17%;width:20%;filter:drop-shadow(0 2px 3px #294c1c50);overflow:visible;animation:float 3.6s ease-in-out infinite}
+.zzz path{stroke-dasharray:1;stroke-dashoffset:1;animation:write 3.6s ease-out infinite}
+.zzz path:nth-child(2){animation-delay:.43s}.zzz path:nth-child(3){animation-delay:.86s}
+@keyframes write{0%,100%{stroke-dashoffset:1;opacity:0}1%{opacity:1}12%,57%{stroke-dashoffset:0;opacity:1}71%{opacity:0;stroke-dashoffset:0}}
+@keyframes float{0%{opacity:0;transform:translate(-4px,7px)}10%,58%{opacity:1}84%,100%{opacity:0;transform:translate(5px,-15px)}}
+.waking .zzz{display:none}
+figcaption{position:relative;bottom:auto;text-align:center;font-size:clamp(14px,1.2vw,17px);line-height:1.65;min-height:7.6em;padding:12px 5px 20px;color:#405243;background:linear-gradient(#f6f6f8,#fff);display:grid;place-items:center}
+.intro strong{color:#193729}.bubble{position:absolute;top:6%;border-radius:23px;line-height:1.45;padding:12px 32px;background:white;color:#234f2b;font-size:1.12em;box-shadow:0 4px 18px #1937291a;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.bubble:before{content:'';position:absolute;left:48%;top:-9px;width:19px;height:19px;background:white;transform:rotate(45deg);border-radius:3px}
+.bubble strong{font-size:1.22em}.awake .intro{visibility:hidden}.awake .bubble{visibility:visible;opacity:1;animation:pop .4s both}
+@keyframes pop{0%{transform:translateY(9px) scale(.8)}70%{transform:translateY(-2px) scale(1.04)}100%{transform:none}}
+.industries{display:grid;grid-template-columns:1fr 1fr}.industries b{text-align:center;padding:27px 0;font-size:clamp(20px,2vw,30px)}.industries b:nth-child(odd){border-right:1px solid #ffffff40}.industries b:nth-child(-n+2){border-bottom:1px solid #ffffff40}
+@media(max-width:360px){figcaption{font-size:13px}}@media(prefers-reduced-motion:reduce){.zzz,.zzz path,.awake .bubble{animation:none;stroke-dashoffset:0}}
+</style></head><body>
+<header><img src="logo.webp" alt="AIMe"></header>
+<main><section class="hero"><div><div class="eyebrow">말로 부탁하는 AI 도우미, 에이미</div>
+<h1>하고 싶은 일은 내가,<br>귀찮은 일은 <em>에이미가.</em></h1>
+<p>“아까 먹었던 거 한 번 더 줘.”<br>메뉴를 다시 찾을 필요 없이 말로 주문하세요.<br>근처 식당을 찾아 예약하는 일도 부탁해 보세요.</p>
+<button type="button" id="wake"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="4" cy="10" rx="2.4" ry="3.3"/><ellipse cx="9" cy="5" rx="2.4" ry="3.5"/><ellipse cx="15" cy="5" rx="2.4" ry="3.5"/><ellipse cx="20" cy="10" rx="2.4" ry="3.3"/><path d="M5 17Q12 4 19 17Q22 24 12 21Q2 24 5 17"/></svg><span>에이미 깨우기</span></button></div>
+<figure><div class="movie"><video id="sleep" autoplay muted playsinline loop poster="poster.jpg" src="otter.mp4" aria-hidden="true"></video><video id="hello" muted playsinline preload="auto" src="hello.mp4" aria-hidden="true"></video><svg class="zzz" aria-hidden="true" viewBox="0 0 120 100" fill="none" stroke="white" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M9 72Q18 67 27 67L13 88Q24 82 32 82"/><path pathLength="1" d="M39 46Q54 40 64 41L44 66Q57 62 70 61"/><path pathLength="1" d="M72 15Q90 9 105 11L78 42Q97 36 113 37"/></svg></div>
+<figcaption aria-live="polite"><div class="intro"><strong>에이미는 똑똑하지만 아직 어린 AI 수달이에요.</strong><br>가끔 졸기도 하지만, 깨워서 도와달라고 하면<br>누구보다 열심히 도와준답니다.</div><div class="bubble"><strong>아! 저 안 잤어요.</strong><br>무엇을 도와드릴까요?</div></figcaption></figure></section>
+<div class="story"><section><div class="eyebrow">에이미의 하루</div><h2>“에이미야, 잠깐만!”</h2>
+<div class="grid">
+<article><div class="pair"><img src="guide.webp" alt="왼쪽을 가리키는 에이미"><img src="guest.webp" alt="급하게 화장실을 찾는 손님"></div><span class="eyebrow">매장 안내</span><h3>“여기 화장실 어디야?”</h3><p>화장실 위치부터 주차 방법까지 바로 알려줘요.</p></article>
+<article><div><img src="table.webp" alt="손님의 추가 주문을 받는 태블릿 속 에이미"></div><span class="eyebrow">테이블오더</span><h3>“한 명 더 왔어. 아까 먹은 거 추가해 줘.”</h3><p>인원 변경과 추가 주문을 한 번에 부탁할 수 있어요.</p></article>
+<article><div><img src="reserve.webp" alt="커플의 예약 부탁에 경례하는 에이미"></div><span class="eyebrow">근처 식당 예약</span><h3>“근처에 지금 바로 갈 수 있는 식당 예약해 줘.”</h3><p>가까운 식당을 찾고 예약을 요청하는 일까지 맡겨 보세요.</p></article>
+<article><div><img src="coffee.webp" alt="할아버지에게 따뜻한 커피를 건네는 에이미"></div><span class="eyebrow">음성 주문</span><h3>“애미야, 따뜻한 커피 한 잔 줄래?”</h3><p>“네, 할아버지! 그런데 저… 에이미예요.”</p></article></div></section></div>
+<section class="systems"><div><div class="eyebrow">직접 개발한 매장 운영 시스템</div><h2>외식 시스템과 <br>AI의 결합</h2><p>“아까 먹은 거 한 번 더 줘.”</p><p>에이미가 이전 주문을 확인해 POS로 보내고, 주방과 홀 직원이 각자 화면에서 바로 확인할 수 있도록 개발하고 있습니다.</p><p>우리 팀이 직접 만든 예약·웨이팅, 주문, 결제, 주방 관리 시스템이 그 바탕입니다.</p></div><div class="scene"><svg role="img" aria-label="테이블오더, 모바일 주문, 셀프오더, 대기 등록, 예약과 주방 화면이 에이미와 AIMe POS로 연결되는 모습" viewBox="0 0 1260 850" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#598025" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 13"><path d="M154 392Q174 427 365 459M460 326V368M794 326V368M1109 392Q1056 425 915 459M323 594H392M882 594H945"/></g>
+<g fill="#193729" font-size="32" font-weight="bold" text-anchor="middle"><svg x="34" y="32" width="225" height="296" viewBox="134 55 293 386"><clipPath id="clip0"><path d="M134 55H427V247H232V441H134Z"/></clipPath><image href="store.webp" width="1734" height="1076" clip-path="url(#clip0)"/></svg><text x="146" y="358">셀프오더</text><svg x="312" y="13" width="303" height="252" viewBox="556 104 306 260"><clipPath id="clip1"><path d="M556 104H724V150H862V364H556Z"/></clipPath><image href="store.webp" width="1734" height="1076" clip-path="url(#clip1)"/></svg><text x="464" y="304">테이블오더</text><svg x="678" y="12" width="243" height="267" viewBox="913 62 290 306"><clipPath id="clip2"><path d="M913 185H986V62H1203V368H913Z"/></clipPath><image href="store.webp" width="1734" height="1076" clip-path="url(#clip2)"/></svg><text x="800" y="304">모바일 주문</text><svg x="1000" y="28" width="242" height="297" viewBox="1300 60 318 391"><clipPath id="clip3"><path d="M1300 60H1618V451H1494V391H1455V240H1300Z"/></clipPath><image href="store.webp" width="1734" height="1076" clip-path="url(#clip3)"/></svg><text x="1121" y="358">웨이팅</text><svg x="10" y="492" width="325" height="202" viewBox="1207 454 343 244"><clipPath id="clip4"><path d="M1207 496H1412V484H1490V454H1540V698H1459V650H1207Z"/></clipPath><image href="store.webp" width="1734" height="1076" clip-path="url(#clip4)"/></svg><text x="168" y="744">예약 · 포장 주문</text><svg x="930" y="463" width="317" height="239" viewBox="1340 710 312 235"><clipPath id="clip5"><path d="M1340 772H1506V710H1652V945H1340Z"/></clipPath><image href="store.webp" width="1734" height="1076" clip-path="url(#clip5)"/></svg><text x="1084" y="744">주방 화면 KDS</text><svg x="377" y="366" width="442" height="317" viewBox="691 413 350 251"><clipPath id="clip6"><path d="M691 413H1041V465H1002V542H932V555H816V664H691Z"/></clipPath><image href="store.webp" width="1734" height="1076" clip-path="url(#clip6)"/></svg><text x="0" y="0"></text>
+<path fill="#111" d="M378 531H808V661Q808 682 788 682H399Q378 682 378 661Z"/><path fill="#e7e4d3" d="M391 529H786V668H391Z"/>
+<rect x="400" y="557" width="320" height="96" rx="12" fill="#143826"/><text x="560" y="626" font-size="57" font-weight="900" fill="white"><tspan fill="#a5ed58">AIMe</tspan> POS</text>
+<image href="manager.webp" x="624" y="372" width="315" height="447"/>
+<text x="559" y="790" font-size="46" text-anchor="middle">AIMe 외식시스템</text>
+</g></svg></div></section>
+<div class="dark"><section class="japan"><div><div class="eyebrow">일본 시장 진출</div><h2>일본 매장에서도<br>주문부터 결제까지</h2><p>우리 팀은 일본에서 소프트뱅크 및 GMO와 결제 단말기 연동을 추진해 왔습니다. 한국 화장품 브랜드의 일본 팝업스토어에서도 현장 판매와 결제를 지원했습니다.</p></div>
+<div class="industries"><b>외식</b><b>병원</b><b>일반 소매</b><b>팝업스토어</b></div></section></div>
+</main><footer>© AIMe</footer>
+<script>
+const sleep=document.querySelector('#sleep'),hello=document.querySelector('#hello'),wake=document.querySelector('#wake'),box=document.querySelector('figure'),label=wake.querySelector('span');
+let awake=false;
+function rest(){awake=false;box.classList.remove('awake','waking');hello.pause();label.textContent='에이미 깨우기';sleep.play().catch(()=>{})}
+hello.onplaying=()=>{if(!awake)return;box.classList.add('awake');sleep.pause();caption.textContent='“아! 저 안 잤어요.”'};
+hello.onended=rest;
+wake.onclick=()=>{if(awake)return rest();awake=true;box.classList.add('waking');hello.currentTime=0;hello.muted=true;label.textContent='다시 재우기';hello.play().catch(rest)};
+</script></body></html>
